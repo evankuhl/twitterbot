@@ -1,0 +1,6 @@
+azure-cognitiveservices-vision-computervision
+msrest
+openai
+requests
+selenium
+undetected-chromedriver
